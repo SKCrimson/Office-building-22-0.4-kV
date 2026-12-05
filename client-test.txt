@@ -1,0 +1,1 @@
+﻿Test file of the ESNProjecting Git client spike. Safe to delete with its branch.
